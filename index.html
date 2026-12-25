@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#050a18">
+<meta name="description" content="星夜 13140 粒子圣诞树：轻触画面，星尘汇聚成缓慢旋转的 3D 圣诞树；轻触树上的礼物盒，拆开一句粒子祝福；再轻触，粒子散开组成「圣诞快乐 · Merry Christmas」。">
+<title>星夜 · 13140 粒子圣诞树</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23060b1c'/%3E%3Ctext x='50' y='72' font-size='62' text-anchor='middle'%3E%E2%9C%A8%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="scene" aria-label="星夜粒子圣诞树：轻触画面切换形态，轻触礼物盒拆开祝福"></canvas>
+
+  <div id="hint" aria-live="polite"></div>
+
+  <div id="bar">
+    <div id="tip">
+      <span class="wide-only">13140 粒子 · 点击 / 轻触画面切换形态 · 点击礼物盒拆开祝福 · 按 C 键切换配色</span>
+      <span class="narrow-only">点按画面切换 · 点按礼物拆祝福</span>
+    </div>
+    <button id="palBtn" type="button" aria-label="切换配色">配色：暖金圣诞</button>
+  </div>
+
+  <div id="loading"><span>正在点亮 13140 颗星尘…</span></div>
+</div>
+<noscript><p style="color:#fff;padding:24px">请启用 JavaScript 后再打开本页面。</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
